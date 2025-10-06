@@ -1,0 +1,29 @@
+# R関連
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# 出力ファイル
+results/
+plots/
+*.csv
+*.png
+*.pdf
+
+# 一時ファイル
+*.tmp
+*.log
+
+# システムファイル
+.DS_Store
+Thumbs.db
+
+# IDE関連
+.vscode/
+.idea/
+
+# データファイル（大きなファイル）
+data/
+*.rds
+*.RData
